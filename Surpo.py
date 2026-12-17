@@ -1,5 +1,2 @@
-<<<<<<< HEAD
-print("hello good world")
-=======
-print("bye world")
->>>>>>> bye
+print("Всё будет хорошо")
+print("Я переживу сессию и не отчислюсь (Наверное)")
